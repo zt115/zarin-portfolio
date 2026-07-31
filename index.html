@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zarin Tasnim — Developer Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <div class="logo">zarin<span>.tasnim</span></div>
+    <div class="navlinks">
+      <a href="#about">about</a>
+      <a href="#skills">skills</a>
+      <a href="#projects">projects</a>
+      <a href="#contact">contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap hero-container">
+
+    <div class="hero-text">
+      <span class="hello">👋 Hello, I'm</span>
+
+      <h1 class="title">
+        Zarin Tasnim
+      </h1>
+
+      <h3 class="role">CIS Student</h3>
+
+      <p class="subtitle">
+        I'm a passionate CIS student at Daffodil International University. I love creating modern, responsive, and user-friendly websites.
+      </p>
+
+      <a href="#contact" class="btn">Contact Me</a>
+    </div>
+
+    <div class="hero-image">
+      <img src="image.jpeg" alt="Zarin Tasnim">
+    </div>
+
+  </div>
+</header>
+
+<section id="about">
+  <div class="wrap">
+    <div class="section-label">01 — about</div>
+    <h2 class="section-title">Currently compiling myself.</h2>
+    <p class="about-text">
+      I'm a <strong>3rd semester Computing and Information System (CIS)</strong> student at <strong>Daffodil International University</strong>. Right now I'm building my foundations — structured problem solving in C, and web fundamentals with HTML, CSS, and JavaScript. This portfolio is a running log of that process, updated as I ship real projects.
+    </p>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <div class="section-label">02 — skills</div>
+    <h2 class="section-title">Toolkit so far</h2>
+    <div class="skills-grid">
+      <div class="skill-card">
+        <div class="skill-name">HTML</div>
+        <div class="skill-tag">markup</div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-name">CSS</div>
+        <div class="skill-tag">styling</div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-name">JavaScript</div>
+        <div class="skill-tag">interactivity</div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-name">C</div>
+        <div class="skill-tag">core logic</div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-name">Problem Solving</div>
+        <div class="skill-tag">fundamentals</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <div class="section-label">03 — projects</div>
+    <h2 class="section-title">Things I'm building</h2>
+    <div class="projects">
+      <div class="project-card">
+        <div class="project-index">01</div>
+        <div>
+          <div class="project-name">Scientific Calculator</div>
+          <p class="project-desc">A browser-based calculator with basic and scientific operations, built to practice DOM manipulation and event handling.</p>
+          <div class="project-stack">
+            <span class="stack-pill">HTML</span><span class="stack-pill">CSS</span><span class="stack-pill">JavaScript</span>
+          </div>
+        </div>
+      </div>
+      <div class="project-card">
+        <div class="project-index">02</div>
+        <div>
+          <div class="project-name">To-Do List App</div>
+          <p class="project-desc">A task manager with add, complete, and delete functionality, using local state to practice front-end logic.</p>
+          <div class="project-stack">
+            <span class="stack-pill">HTML</span><span class="stack-pill">CSS</span><span class="stack-pill">JavaScript</span>
+          </div>
+        </div>
+      </div>
+      <div class="project-card">
+        <div class="project-index">03</div>
+        <div>
+          <div class="project-name">Student Result Processor (C)</div>
+          <p class="project-desc">A command-line program that takes student marks as input, calculates grades and GPA, and prints a formatted report — built to practice structured problem solving in C.</p>
+          <div class="project-stack">
+            <span class="stack-pill">C</span><span class="stack-pill">Problem Solving</span>
+          </div>
+        </div>
+      </div>
+      <div class="project-card">
+        <div class="project-index">04</div>
+        <div>
+          <div class="project-name">Responsive Landing Page</div>
+          <p class="project-desc">A fully responsive one-page site built from scratch to practice layout systems, typography, and mobile-first design.</p>
+          <div class="project-stack">
+            <span class="stack-pill">HTML</span><span class="stack-pill">CSS</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p class="placeholder-note">// these are starter project ideas matched to your current skill level — swap in your real projects as you build them.</p>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="section-label">04 — contact</div>
+    <h2 class="section-title">Let's connect</h2>
+    <div class="contact-box">
+      <p>Open to internships, collaborations, and anything that helps me learn.</p>
+      <a class="email-btn" href="mailto:253-16-115@diu.edu.bd">253-16-115@diu.edu.bd</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  built by Zarin Tasnim — © 2026
+</footer>
+
+<script>
+  const lines = [
+    { type:'cmd', text:'whoami' },
+    { type:'out', text:'zarin_tasnim — CIS student, DIU' },
+    { type:'cmd', text:'cat status.txt' },
+    { type:'out', text:'3rd semester | learning to build things that work' },
+    { type:'cmd', text:'./run_portfolio.sh' },
+    { type:'out', text:'compiling... done. welcome.' },
+  ];
+
+  const body = document.getElementById('termBody');
+  let lineIndex = 0;
+
+  function typeLine(){
+    if(lineIndex >= lines.length){
+      const cur = document.createElement('span');
+      cur.className = 'cursor';
+      body.appendChild(cur);
+      return;
+    }
+    const l = lines[lineIndex];
+    const div = document.createElement('div');
+    div.className = 'term-line';
+    body.appendChild(div);
+
+    if(l.type === 'cmd'){
+      const prompt = document.createElement('span');
+      prompt.className = 'prompt';
+      prompt.textContent = '$ ';
+      div.appendChild(prompt);
+      let i = 0;
+      const typer = setInterval(()=>{
+        div.textContent = '';
+        div.appendChild(prompt);
+        div.appendChild(document.createTextNode(l.text.slice(0,i+1)));
+        i++;
+        if(i >= l.text.length){
+          clearInterval(typer);
+          lineIndex++;
+          setTimeout(typeLine, 250);
+        }
+      }, 35);
+    } else {
+      div.className = 'term-line out';
+      div.textContent = l.text;
+      lineIndex++;
+      setTimeout(typeLine, 350);
+    }
+  }
+  typeLine();
+</script>
+
+</body>
+</html>
