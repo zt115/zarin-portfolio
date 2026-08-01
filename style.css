@@ -344,3 +344,9 @@ footer{ text-align:center; padding:30px 0; color:var(--muted); font-size:0.8rem;
     background:var(--accent);
     color:#fff;
 }
+.project-img{
+    width:100%;
+    border-radius:12px;
+    margin-bottom:15px;
+    border:2px solid #333;
+}
